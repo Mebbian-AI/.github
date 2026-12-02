@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="340" viewBox="0 0 1280 340" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1280" height="340" rx="20" fill="#fbfaf7"/>
+<clipPath id="c"><rect width="1280" height="340" rx="20"/></clipPath>
+<g clip-path="url(#c)"><defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+<path d="M32 0H0V32" fill="none" stroke="#e7e4dc" stroke-width="1" opacity=".55"/></pattern></defs>
+<rect width="1280" height="340" fill="url(#g)"/><text x="64" y="70" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1c7f76" letter-spacing="2">RESEARCH  ·  AEC-BENCH</text><text x="64" y="110" font-size="28" font-weight="650" fill="#24231f" letter-spacing="-.5">Same model. Our read on top.</text><text x="64" y="142" font-size="16" fill="#5d5a52">12 public AEC-Bench sheet-index tests.</text><text x="64" y="180" font-size="14" fill="#5d5a52">Without our read</text><rect x="64" y="190" width="1000" height="26" rx="13" fill="#f5f3ee"/><rect x="64" y="190" width="820" height="26" rx="13" fill="#8f8a7e"/><text x="1092" y="212" font-size="30" font-weight="700" fill="#5d5a52">82%</text><text x="64" y="246" font-size="14" fill="#5d5a52">With our read</text><rect x="64" y="256" width="1000" height="26" rx="13" fill="#f5f3ee"/><rect x="64" y="256" width="890" height="26" rx="13" fill="#2fb8ab"/><text x="1092" y="278" font-size="30" font-weight="700" fill="#24231f">89%</text></g>
+<rect x=".5" y=".5" width="1279" height="339" rx="20" fill="none" stroke="#e7e4dc"/>
+</svg>
